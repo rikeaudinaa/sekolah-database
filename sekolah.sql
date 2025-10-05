@@ -51,5 +51,9 @@ where mata_pelajaran = 'Ekonomi';
 
 select * from nilai;
 
+-- Commit kedua: menambahkan data siswa dan nilai
+
+-- Commit ketiga: menambahkan query SELECT, UPDATE, DELETE
+
 
 
